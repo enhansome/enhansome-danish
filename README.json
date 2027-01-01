@@ -21,7 +21,7 @@
                 "open_issues": 1,
                 "owner": "Helsinki-NLP",
                 "repo": "XED",
-                "stars": 64,
+                "stars": 66,
                 "topics": [
                   "classification",
                   "emotion-detection",
@@ -138,7 +138,7 @@
                 "open_issues": 49,
                 "owner": "facebookresearch",
                 "repo": "LASER",
-                "stars": 3657,
+                "stars": 3656,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:59:29.053Z"
@@ -166,7 +166,7 @@
                 "open_issues": 13,
                 "owner": "facebookresearch",
                 "repo": "voxpopuli",
-                "stars": 575,
+                "stars": 574,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:59:29.053Z"
@@ -194,7 +194,7 @@
                 "open_issues": 21,
                 "owner": "fnielsen",
                 "repo": "afinn",
-                "stars": 472,
+                "stars": 473,
                 "topics": [
                   "afinn",
                   "danish",
@@ -242,7 +242,7 @@
                 "open_issues": 0,
                 "owner": "steffan267",
                 "repo": "Sentiment-Analysis-on-Danish-Social-Media",
-                "stars": 9,
+                "stars": 8,
                 "topics": [
                   "comments",
                   "danish",
@@ -307,7 +307,7 @@
                 "open_issues": 6,
                 "owner": "fnielsen",
                 "repo": "dasem",
-                "stars": 18,
+                "stars": 17,
                 "topics": [
                   "danish",
                   "word-embeddings"
@@ -331,7 +331,7 @@
                 "open_issues": 6,
                 "owner": "fnielsen",
                 "repo": "dasem",
-                "stars": 18,
+                "stars": 17,
                 "topics": [
                   "danish",
                   "word-embeddings"
@@ -443,7 +443,7 @@
                 "open_issues": 11,
                 "owner": "certainlyio",
                 "repo": "nordic_bert",
-                "stars": 173,
+                "stars": 172,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:59:29.053Z"
@@ -485,7 +485,7 @@
                 "open_issues": 0,
                 "owner": "sarnikowski",
                 "repo": "danish_transformers",
-                "stars": 30,
+                "stars": 29,
                 "topics": [
                   "huggingface",
                   "nlp",
@@ -511,7 +511,7 @@
                 "open_issues": 0,
                 "owner": "sarnikowski",
                 "repo": "danish_transformers",
-                "stars": 30,
+                "stars": 29,
                 "topics": [
                   "huggingface",
                   "nlp",
@@ -729,7 +729,7 @@
                 "open_issues": 0,
                 "owner": "ITUnlp",
                 "repo": "daner",
-                "stars": 17,
+                "stars": 16,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:59:29.053Z"
@@ -782,7 +782,7 @@
                 "open_issues": 21,
                 "owner": "fnielsen",
                 "repo": "afinn",
-                "stars": 472,
+                "stars": 473,
                 "topics": [
                   "afinn",
                   "danish",
@@ -851,7 +851,7 @@
                 "open_issues": 19,
                 "owner": "Proteusiq",
                 "repo": "hisia",
-                "stars": 14,
+                "stars": 13,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:59:29.053Z"
@@ -964,11 +964,11 @@
                 "id": 342374083,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-29T17:27:48Z",
-                "open_issues": 15,
+                "last_commit": "2026-12-13T19:50:30Z",
+                "open_issues": 16,
                 "owner": "centre-for-humanities-computing",
                 "repo": "DaCy",
-                "stars": 105,
+                "stars": 107,
                 "topics": [
                   "coreference-resolution",
                   "danish",
@@ -1037,7 +1037,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T13:01:36.338Z",
+    "last_updated": "2027-01-01T21:40:12.837Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome resources for Danish language technology",

@@ -6,7 +6,7 @@ A curated list of awesome resources for Danish language technology
 
 ### Corpora
 
-* [XED](https://github.com/Helsinki-NLP/XED) ⭐ 64 | 🐛 1 | 🌐 Jupyter Notebook | 📅 2023-05-03 - emotion annotated movie subtitles. Described in *[XED: A Multilingual Dataset for Sentiment Analysis and Emotion Detection](https://www.aclweb.org/anthology/2020.coling-main.575.pdf)* ([Scholia](https://scholia.toolforge.org/work/Q105978198)).
+* [XED](https://github.com/Helsinki-NLP/XED) ⭐ 66 | 🐛 1 | 🌐 Jupyter Notebook | 📅 2023-05-03 - emotion annotated movie subtitles. Described in *[XED: A Multilingual Dataset for Sentiment Analysis and Emotion Detection](https://www.aclweb.org/anthology/2020.coling-main.575.pdf)* ([Scholia](https://scholia.toolforge.org/work/Q105978198)).
 * [Corona Dataset](https://github.com/certainlyio/corona_dataset) ⭐ 11 | 🐛 0 | 📅 2020-05-07 - Question dataset from Certainly annotated for domain and intent.
 * [DaN+](https://github.com/bplank/DaNplus) ⭐ 4 | 🐛 0 | 🌐 Python | 📅 2023-01-24 - annotated for nested named entities on top of the entire Danish Universal Dependencies (UD\_Danish-DDT) and 3 new web domains and includes lexical normalization. Described in *[DaN+: Danish Nested Named Entities and Lexical Normalization](https://www.aclweb.org/anthology/2020.coling-main.583/)*
 * [Danish review dataset](https://github.com/AlessandroGianfelici/danish_reviews_dataset) ⭐ 2 | 🐛 0 | 📅 2023-10-22 - Trustpilot-crawled dataset by Alessandro Gianfelici with  44,085 reviews .
@@ -57,9 +57,9 @@ A curated list of awesome resources for Danish language technology
 
 ### Dictionaries and ontologies
 
-* [AFINN](https://github.com/fnielsen/afinn/tree/master/afinn/data) ⭐ 472 | 🐛 21 | 🌐 Jupyter Notebook | 📅 2022-04-04 - Danish lexicons annotated for sentiment.
+* [AFINN](https://github.com/fnielsen/afinn/tree/master/afinn/data) ⭐ 473 | 🐛 21 | 🌐 Jupyter Notebook | 📅 2022-04-04 - Danish lexicons annotated for sentiment.
 * [The Danish Sentiment Lexicon](https://github.com/dsldk/danish-sentiment-lexicon) ⭐ 9 | 🐛 1 | 📅 2022-12-20 - Det Danske Sentimentleksikon (DDS) 13,859 headwords assigned with polarity values.
-* [SAM lexicon](https://github.com/steffan267/Sentiment-Analysis-on-Danish-Social-Media/tree/master/Lexicon) ⭐ 9 | 🐛 0 | 📅 2020-05-28 - sentiment analysis word list extended from AFINN to 4275 lines. Described in *[Sentiment Analysis Multitool, SAM](https://raw.githubusercontent.com/lucaspuvis/SAM/master/Thesis.pdf)*.
+* [SAM lexicon](https://github.com/steffan267/Sentiment-Analysis-on-Danish-Social-Media/tree/master/Lexicon) ⭐ 8 | 🐛 0 | 📅 2020-05-28 - sentiment analysis word list extended from AFINN to 4275 lines. Described in *[Sentiment Analysis Multitool, SAM](https://raw.githubusercontent.com/lucaspuvis/SAM/master/Thesis.pdf)*.
 * [concreteness-estimates-da](https://github.com/billdthompson/cogsci-auto-norm/blob/master/results/concreteness-estimates-da.csv) ⭐ 0 | 🐛 0 | 🌐 Python | 📅 2018-02-02 - Bill D. Thompson's concreteness estimates for Danish words, as detailed in *[Automatic Estimation of Lexical Concreteness in 77 Languages](http://pubman.mpdl.mpg.de/pubman/item/escidoc:2622741/component/escidoc:2622739/Thompson_Lupyan_2018.pdf)* ([Scholia](https://scholia.toolforge.org/work/Q56219750)).
 * [Det Centrale Ordregister](https://ordregister.dk/) - identifier for words and their inflections with 516,017 forms (COR).
 * [NST-lexical-database](http://www.nb.no/sprakbanken/show?serial=sbr-26) A pronunciation dictionary compiled by Nordisk Språkteknologi and made available by the Norwegian Library Service.
@@ -82,8 +82,8 @@ A curated list of awesome resources for Danish language technology
 
 ### Word sets
 
-* [Wordsim353-da](https://github.com/fnielsen/dasem/tree/master/dasem/data/wordsim353-da) ⭐ 18 | 🐛 6 | 🌐 Python | 📅 2020-09-24 - Danish translation by Finn Årup Nielsen of the English Wordsim353 English word pair set. Also available in [danlp](https://github.com/alexandrainst/danlp/blob/master/docs/docs/datasets.md#wordsim-353) ⚠️ Archived.
-* [Four words](https://github.com/fnielsen/dasem/tree/master/dasem/data) ⭐ 18 | 🐛 6 | 🌐 Python | 📅 2020-09-24 - 100 odd-one-out sets of 4 words or phrases.
+* [Wordsim353-da](https://github.com/fnielsen/dasem/tree/master/dasem/data/wordsim353-da) ⭐ 17 | 🐛 6 | 🌐 Python | 📅 2020-09-24 - Danish translation by Finn Årup Nielsen of the English Wordsim353 English word pair set. Also available in [danlp](https://github.com/alexandrainst/danlp/blob/master/docs/docs/datasets.md#wordsim-353) ⚠️ Archived.
+* [Four words](https://github.com/fnielsen/dasem/tree/master/dasem/data) ⭐ 17 | 🐛 6 | 🌐 Python | 📅 2020-09-24 - 100 odd-one-out sets of 4 words or phrases.
 * [Danish-Similarity-Dataset](https://github.com/kuhumcst/Danish-Similarity-Dataset) ⭐ 8 | 🐛 0 | 📅 2020-05-22 - Similarity scores for 99 Danish word pairs by Nina Schneidermann and Bolette Sandford Pedersen. Also available in [danlp](https://github.com/alexandrainst/danlp/blob/master/docs/docs/datasets.md#danish-similarity-dataset) ⚠️ Archived.
 * [Clinical similarity dataset](https://github.com/jannikskytt/DaClinWordEmbeddings/blob/main/Clinical%20similarity%20dataset.txt) ⭐ 0 | 🐛 0 | 📅 2023-03-07 - 289 word pairs score for similarity.
 
@@ -98,10 +98,10 @@ A curated list of awesome resources for Danish language technology
 
 ### Neural text models
 
-* [Danish BERT](https://github.com/mollerhoj/danish_bert) ⭐ 173 | 🐛 11 | 📅 2021-11-12 - Certainly's (Botxo/Møllerhøj) Weights for a BERT trained on a large Danish corpora.
+* [Danish BERT](https://github.com/mollerhoj/danish_bert) ⭐ 172 | 🐛 11 | 📅 2021-11-12 - Certainly's (Botxo/Møllerhøj) Weights for a BERT trained on a large Danish corpora.
 * [WikiBERT](https://github.com/turkunlp/wikibert) ⭐ 33 | 🐛 1 | 📅 2020-05-25 - BERT model for many languages, including Danish. Described in *[WikiBERT models: deep transfer learning for many languages ](https://ep.liu.se/ecp/178/001/ecp2021178001.pdf)* ([Scholia](https://scholia.toolforge.org/work/Q107059867))
-* [Danish ELECTRA](https://github.com/sarnikowski/danish_transformers/tree/main/electra) ⭐ 30 | 🐛 0 | 📅 2021-08-27 - Philip Tamimi-Sarnikowski's Danish ELECTRA model. Available in the transformer library.
-* [ConvBERT](https://github.com/sarnikowski/danish_transformers/blob/main/convbert/README.md) ⭐ 30 | 🐛 0 | 📅 2021-08-27 - Philip Tamimi-Sarnikowski's model
+* [Danish ELECTRA](https://github.com/sarnikowski/danish_transformers/tree/main/electra) ⭐ 29 | 🐛 0 | 📅 2021-08-27 - Philip Tamimi-Sarnikowski's Danish ELECTRA model. Available in the transformer library.
+* [ConvBERT](https://github.com/sarnikowski/danish_transformers/blob/main/convbert/README.md) ⭐ 29 | 🐛 0 | 📅 2021-08-27 - Philip Tamimi-Sarnikowski's model
 * [A-ttack](https://github.com/ogtal/A-ttack) ⭐ 9 | 🐛 0 | 🌐 Python | 📅 2023-05-31 - Ælæctra-based model for detection of "textual attacks" developed by [Analyse & Tal](https://ogtal.dk/). Related to the Ha-te model.
 * [Ha-te](https://github.com/ogtal/Ha-te) ⭐ 6 | 🐛 0 | 🌐 Python | 📅 2022-01-24 - Hate speech detection based on Ælæctra developed by [Analyse & Tal](https://ogtal.dk/). Related to the A-ttack model.
 * [daT5-summariser](https://huggingface.co/sarakolding/daT5-summariser) - Danish abstractive summarisation of news articles based on mT5-base.
@@ -133,7 +133,7 @@ A curated list of awesome resources for Danish language technology
 ### Named entity recognition
 
 * [flair+danlp ner-tagger](https://github.com/alexandrainst/danlp/blob/master/docs/docs/tasks/ner.md) ⚠️ Archived - Flair NER tagger trained by the Alexandra Institute.
-* [daner](https://github.com/ITUnlp/daner) ⭐ 17 | 🐛 0 | 🌐 Shell | 📅 2019-07-23 - Named entity extraction from ITU NLP. Described in *[DKIE: Open Source Information Extraction for Danish](https://aclanthology.org/E14-2016.pdf)* ([Scholia](https://scholia.toolforge.org/work/Q28609956)).
+* [daner](https://github.com/ITUnlp/daner) ⭐ 16 | 🐛 0 | 🌐 Shell | 📅 2019-07-23 - Named entity extraction from ITU NLP. Described in *[DKIE: Open Source Information Extraction for Danish](https://aclanthology.org/E14-2016.pdf)* ([Scholia](https://scholia.toolforge.org/work/Q28609956)).
 * [DaLUKE](https://github.com/peleiden/daLUKE) ⭐ 9 | 🐛 7 | 🌐 Python | 📅 2022-01-09 - Danish named entity recognition based on LUKE. Described in *[DaLUKE: The Entity-aware,Danish Language Model](https://peleiden.github.io/bug-free-guacamole/main.pdf)*.
 * [ScandiNER](https://huggingface.co/saattrupdan/nbailab-base-ner-scandi) - Scandinavian named entity recognition, achieving state-of-the-art performance in Danish, Norwegian (both Bokmål and Nynorsk), Swedish, Icelandic and Faroese.
 * [spaCy](https://spacy.io) - Python-based named entity extraction
@@ -146,7 +146,7 @@ A curated list of awesome resources for Danish language technology
 
 ### Sentiment analysis
 
-* [afinn](https://github.com/fnielsen/afinn/) ⭐ 472 | 🐛 21 | 🌐 Jupyter Notebook | 📅 2022-04-04 - Python package with AFINN Danish lexicon annotated for sentiment, also installable with `pip install afinn`.
+* [afinn](https://github.com/fnielsen/afinn/) ⭐ 473 | 🐛 21 | 🌐 Jupyter Notebook | 📅 2022-04-04 - Python package with AFINN Danish lexicon annotated for sentiment, also installable with `pip install afinn`.
 * [Sentida](https://github.com/Guscode/Sentida/) ⭐ 22 | 🐛 3 | 🌐 Python | 📅 2021-12-14 - R package With Danish sentiment lexicon and handling of, e.g., negation. Detailed in *[SENTIDA: A New Tool for Sentiment Analysis in Danish](https://tidsskrift.dk/lwo/article/download/115711/163973/)* ([Scholia](https://scholia.toolforge.org/work/Q67272735)).
 * [senda](https://github.com/ebanalyse/senda) ⭐ 18 | 🐛 0 | 🌐 Python | 📅 2021-05-25 - Python package with transformer-based sentiment analysis from Ekstra Bladet Analyse with as of 2021 [state-of-the-art performance](https://danlp-alexandra.readthedocs.io/en/latest/docs/tasks/sentiment_analysis.html#benchmark-of-polarity-classification) on one dataset.
 * [Hisia](https://github.com/Proteusiq/hisia) ⚠️ Archived - Python package with pre-trained machine-learning based Danish sentiment analysis by Prayson Wilfred Daniel.
@@ -166,7 +166,7 @@ A curated list of awesome resources for Danish language technology
 ### Fundamental processing
 
 * [DaNLP](https://github.com/alexandrainst/danlp/) ⚠️ Archived - "a repository for Natural Language Processing resources for the Danish Language."
-* [dacy](https://github.com/KennethEnevoldsen/DaCy) ⭐ 105 | 🐛 15 | 🌐 Python | 📅 2026-11-29 - Danish spaCy pipeline.
+* [dacy](https://github.com/KennethEnevoldsen/DaCy) ⭐ 107 | 🐛 16 | 🌐 Python | 📅 2026-12-13 - Danish spaCy pipeline.
 * [dapipe](https://github.com/ITUnlp/dapipe) ⭐ 7 | 🐛 1 | 🌐 Shell | 📅 2018-05-30 - Danish UD-pipe: tokenisation, lemmatisation, PoS tagging, morphology, dependencies.
 * [bornholmsk](https://github.com/leondz/bornholmsk) ⭐ 2 | 🐛 8 | 🌐 HTML | 📅 2022-05-11 - Datasets and embeddings for the Bornholmsk dialect.
 * [UDPipe](http://ufal.mff.cuni.cz/udpipe) - Non-language specific version of dapipe. Newer version of the Danish-DDT model than that which is offered by dapipe is available at <https://lindat.mff.cuni.cz/repository/xmlui/handle/11234/1-2998>
@@ -195,4 +195,4 @@ A curated list of awesome resources for Danish language technology
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2027-01-01._
